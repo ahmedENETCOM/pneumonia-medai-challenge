@@ -1,0 +1,8 @@
+CHEST X-RAY NARRATIVE REPORT
+============================
+Patient ID: img_0005 | Date: 2026-02-22
+AI Classification: Pneumonia (confidence: 100.0%)
+
+Examination of this chest radiograph reveals findings consistent with pulmonary pathology. The lung parenchyma demonstrates increased opacity with unilateral airspace disease. The pattern of opacification is most consistent with bacterial pneumonia. The cardiac silhouette and mediastinum appear potentially obscured by overlying opacity. Clinical correlation with presenting symptoms, fever, and laboratory findings is strongly recommended. Antibiotic therapy may be warranted pending microbiological workup.
+
+DISCLAIMER: AI-generated report for research purposes only.

@@ -1,0 +1,12 @@
+{
+  "embed_dim": 512,
+  "model": "ResNet-18 (pretrained ImageNet)",
+  "similarity": "cosine (L2-normalized inner product)",
+  "index_type": "FAISS IndexFlatIP",
+  "splits": {
+    "train": 4708,
+    "val": 524,
+    "test": 624
+  },
+  "full_size": 5856
+}

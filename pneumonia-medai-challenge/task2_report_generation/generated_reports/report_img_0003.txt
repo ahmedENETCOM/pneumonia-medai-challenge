@@ -1,0 +1,8 @@
+CHEST X-RAY NARRATIVE REPORT
+============================
+Patient ID: img_0003 | Date: 2026-02-22
+AI Classification: Normal (confidence: 99.9%)
+
+This chest radiograph demonstrates clear lung fields bilaterally without evidence of focal consolidation, pleural effusion, or pneumothorax. The cardiac silhouette is within normal limits and the mediastinum is not widened. The bony thorax appears intact. The diaphragmatic contours are smooth and the costophrenic angles are sharp. Overall, this is a normal chest radiograph without radiographic evidence of acute cardiopulmonary pathology.
+
+DISCLAIMER: AI-generated report for research purposes only.

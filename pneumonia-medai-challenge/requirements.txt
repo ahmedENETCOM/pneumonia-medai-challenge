@@ -1,0 +1,35 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+timm>=0.9.0
+
+# Medical Imaging Dataset
+medmnist>=3.0.0
+
+# Machine Learning & Evaluation
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Vector Search
+faiss-cpu>=1.7.4
+
+# Progress & Utilities
+tqdm>=4.65.0
+
+# VLM (Task 2 - GPU recommended)
+transformers>=4.40.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0  # For 4-bit quantization on Colab
+
+# Optional: Advanced embedding models
+# open-clip-torch>=2.20.0  # For CLIP-based embeddings
+# sentence-transformers>=2.2.0  # For text embeddings
